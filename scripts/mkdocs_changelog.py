@@ -35,6 +35,6 @@ def on_page_context(context, page, config, nav):
     """Send the changelog edit button to CHANGELOG.md in the repository."""
     if page.file.src_path == "changelog.md":
         page.edit_url = (
-            "https://github.com/mrjoshuap/ansible-ezcve/edit/main/CHANGELOG.md"
+            "https://github.com/mrjoshuap-hq/ansible-ezcve/edit/main/CHANGELOG.md"
         )
     return context

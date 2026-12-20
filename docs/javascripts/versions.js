@@ -4,8 +4,8 @@
     return;
   }
 
-  var releasesUrl = "https://github.com/mrjoshuap/ansible-ezcve/releases";
-  var api = "https://api.github.com/repos/mrjoshuap/ansible-ezcve/releases?per_page=20";
+  var releasesUrl = "https://github.com/mrjoshuap-hq/ansible-ezcve/releases";
+  var api = "https://api.github.com/repos/mrjoshuap-hq/ansible-ezcve/releases?per_page=20";
 
   function escapeHtml(value) {
     return String(value)

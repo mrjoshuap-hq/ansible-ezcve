@@ -1,9 +1,9 @@
 ---
 site_name: mrjoshuap.ezcve
-site_url: https://mrjoshuap.github.io/ansible-ezcve/
+site_url: https://mrjoshuap-hq.github.io/ansible-ezcve/
 site_description: Ansible roles that audit individual CVEs, with optional limited mitigation.
-repo_url: https://github.com/mrjoshuap/ansible-ezcve
-repo_name: mrjoshuap/ansible-ezcve
+repo_url: https://github.com/mrjoshuap-hq/ansible-ezcve
+repo_name: mrjoshuap-hq/ansible-ezcve
 edit_uri: edit/main/docs/
 copyright: MIT
 theme:
