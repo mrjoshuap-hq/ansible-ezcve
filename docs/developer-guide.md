@@ -36,10 +36,10 @@ mitigation off unless that role implements a limited workaround.
 
 ## Releases
 
-`version:` in [`galaxy.yml`](https://github.com/mrjoshuap/ansible-ezcve/blob/main/galaxy.yml)
+`version:` in [`galaxy.yml`](https://github.com/mrjoshuap-hq/ansible-ezcve/blob/main/galaxy.yml)
 is the next release, written as `X.Y.Z`. It has no `v` prefix and no
-prerelease suffix. [`scripts/release_version.py`](https://github.com/mrjoshuap/ansible-ezcve/blob/main/scripts/release_version.py)
-chooses the Galaxy version. [`.github/workflows/publish.yml`](https://github.com/mrjoshuap/ansible-ezcve/blob/main/.github/workflows/publish.yml)
+prerelease suffix. [`scripts/release_version.py`](https://github.com/mrjoshuap-hq/ansible-ezcve/blob/main/scripts/release_version.py)
+chooses the Galaxy version. [`.github/workflows/publish.yml`](https://github.com/mrjoshuap-hq/ansible-ezcve/blob/main/.github/workflows/publish.yml)
 builds and uploads it.
 
 - Tag `vX.Y.Z` on the commit whose `galaxy.yml` version is `X.Y.Z`.
@@ -97,7 +97,7 @@ role on localhost. The lint workflow runs the same checks on every push.
 
 This site is [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
 Source pages live in `docs/`. `scripts/mkdocs_changelog.py` copies
-[`CHANGELOG.md`](https://github.com/mrjoshuap/ansible-ezcve/blob/main/CHANGELOG.md)
+[`CHANGELOG.md`](https://github.com/mrjoshuap-hq/ansible-ezcve/blob/main/CHANGELOG.md)
 to the changelog page at build time so the site and the repository share one
 changelog. The same hook inserts the Dashboard nav item. `docs/dashboard.html`
 is copied as a static file and is not rendered as Markdown, so that page can
@@ -114,12 +114,12 @@ pip install mkdocs-material
 mkdocs serve
 ```
 
-[`.github/workflows/pages.yml`](https://github.com/mrjoshuap/ansible-ezcve/blob/main/.github/workflows/pages.yml)
+[`.github/workflows/pages.yml`](https://github.com/mrjoshuap-hq/ansible-ezcve/blob/main/.github/workflows/pages.yml)
 builds the site on pushes to `main` that change `docs/`, `mkdocs.yml`,
 `CHANGELOG.md`, the changelog hook, or the workflow, and on
 `workflow_dispatch`.
 
 After that workflow is on `main`, set the repository Pages source to
 **GitHub Actions** once (Settings → Pages). The published site is
-<https://mrjoshuap.github.io/ansible-ezcve/>.
+<https://mrjoshuap-hq.github.io/ansible-ezcve/>.
 `galaxy.yml` `documentation` and `homepage` point there.
